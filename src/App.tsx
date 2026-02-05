@@ -32,8 +32,8 @@ export const App = () => {
       sort === "default"
         ? 0
         : sort === "asc"
-        ? a.name.localeCompare(b.name)
-        : b.name.localeCompare(a.name)
+          ? a.name.localeCompare(b.name)
+          : b.name.localeCompare(a.name),
     );
 
   return (
